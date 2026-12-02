@@ -1,0 +1,6 @@
+import{B as e}from"./index-Cq5-rvfT.js";import{A as s}from"./article-list-COB4Uu9H.js";import{u as i}from"./index-Bb1XDnsA.js";import"./genStyleUtils-BZvmOUfN.js";import"./get-keywords-array-CnCAmZk4.js";import"./meta-BJIxZxx6.js";import"./route-to-file-path-1zVQniNV.js";import"./mdx-vdUjdZ83.js";import"./markdown-renderer.lazy-tfS6ZMlB.js";import"./with-animation-frame-ByrJhZOX.js";import"./button-BT4NB26s.js";import"./CloseOutlined-BT-RX-U0.js";function r(t){const n={h1:"h1",hr:"hr",p:"p",strong:"strong",...i(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(n.h1,{children:"Artikel und Leitfäden"}),`
+`,e.jsxs(n.p,{children:["[SUBTITLE] ",e.jsx(n.strong,{children:"Software und Automation verstehen."})]}),`
+`,e.jsx(n.p,{children:"Wissen schafft Vertrauen. Hier teile ich Deep-Dives, technisches Hintergrundwissen und Erkenntnisse aus meinem Alltag als Ingenieur und Entwickler. Ob konkretes Praxisprojekt, die Analyse einer Systemarchitektur oder ein gedanklicher Ausflug in neue Technologien – hier dokumentiere ich, was technisch machbar ist, wenn man nach einem klaren Prinzip arbeitet: Geplant wie ein Ingenieur, gebaut wie ein Entwickler."}),`
+`,e.jsx(n.hr,{}),`
+`,e.jsx("br",{}),`
+`,e.jsx(s,{})]})}function f(t={}){const{wrapper:n}={...i(),...t.components};return n?e.jsx(n,{...t,children:e.jsx(r,{...t})}):r(t)}export{f as default};

@@ -1,0 +1,1 @@
+import{m as r}from"./mdx-vdUjdZ83.js";import"./markdown-renderer.lazy-tfS6ZMlB.js";import"./index-Cq5-rvfT.js";import"./route-to-file-path-1zVQniNV.js";function n(o){return r(o)}export{n as makePreloadContent};

@@ -1,6 +1,0 @@
-import{B as e}from"./index-BmbJ0cUb.js";import{A as i}from"./article-list-KIdRJudz.js";import{u as o}from"./index-J6nGJ_gH.js";import"./genStyleUtils-Dy7xOAP5.js";import"./get-keywords-array-CnCAmZk4.js";import"./meta-DrVbyoMp.js";import"./route-to-file-path-xBFHBeZA.js";import"./mdx-eFqp0ZCZ.js";import"./markdown-renderer.lazy-DcOHxYdj.js";import"./with-animation-frame-HAaUtnq3.js";import"./button-DQyjXqed.js";import"./CloseOutlined-gqnKQAAM.js";function r(t){const n={h1:"h1",hr:"hr",p:"p",strong:"strong",...o(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(n.h1,{children:"Articles and guides"}),`
-`,e.jsxs(n.p,{children:["[SUBTITLE] ",e.jsx(n.strong,{children:"Software and automation explained."})]}),`
-`,e.jsx(n.p,{children:"Knowledge builds trust. Here I share deep dives, technical background knowledge, and insights from my daily work as an engineer and developer. Whether it's a concrete hands-on project, the analysis of a system architecture, or a conceptual excursion into new technologies – here I document what is technically feasible when you work according to a clear principle: Designed like an engineer, built like a developer."}),`
-`,e.jsx(n.hr,{}),`
-`,e.jsx("br",{}),`
-`,e.jsx(i,{})]})}function f(t={}){const{wrapper:n}={...o(),...t.components};return n?e.jsx(n,{...t,children:e.jsx(r,{...t})}):r(t)}export{f as default};
